@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello world, I'm CyanBadger24
 
-<!--
-**CyanBadger24/CyanBadger24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+One more refactor. Technical writer.
 
-Here are some ideas to get you started:
+> Backend developer | Python & Django. Exploring C++. Learning Estonian. 🌱 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, JavaScript, Python & pandas, Haskell, Kotlin & Android
+- 🔨 Building a side project that keeps growing
+- 🧪 Exploring CSS
+- 📚 Learning PHP and Rust
+- 🔭 Currently building an open-source library
+- 🌱 Learning English and Japanese
+- Loves fountain pens and trail running
+- Trying to keep the plants alive
